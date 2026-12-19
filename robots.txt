@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /karatgoldguide/
+
+Sitemap: https://jamesdosan0-sudo.github.io/karatgoldguide/sitemap.xml
+
+
